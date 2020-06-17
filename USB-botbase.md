@@ -1,4 +1,5 @@
 As of right now, USB functionality only works on Android. The code is heavily based on [NHSE](https://github.com/kwsch/NHSE)'s USB injection functionality, which I also wrote, but no longer uses Libusbdotnet.
+
 USB functionality is great because you can visit an island using local network play and throw a bunch of cool things like gold/nmts/fossils or anything else you'd like on the floor and leave them there. I use this to transfer items from my offline atmosphere console to my legit online console all the time, but I am not responsible if you get banned for this.
 
 You will firstly need to download and install USB-botbase from https://github.com/fishguy6564/USB-Botbase to your console, no driver or library is required on your Android device as this functionality is handled by the app.

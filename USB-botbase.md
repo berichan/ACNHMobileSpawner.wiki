@@ -14,7 +14,7 @@ This is a picture of my setup; the OTG hub side goes into the Android device:
 
 ### Usage
 
-Go into the Settings (gear in the top left corner) of the app and change the injector protocol to UsbBotAndroid.
+Go into the Settings (gear in the top left corner) of the app and change the injector protocol to UsbBotAndroid, then close the Settings panel by pressing x in the top right corner.
 
 <img src="https://i.imgur.com/IzYrJCT.png" width = "500">
 

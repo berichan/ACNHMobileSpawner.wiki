@@ -4,4 +4,4 @@ ACNHMS supports two ways of injecting items to ACNH, over the network via [sys-b
 
 Please note at the time of writing sys-botbase and usb-botbase cannot run on a switch at the same time.
 
-Use the sidebar to select the inventory editing type you wish to use.
+Use the sidebar to select the inventory editing type you wish to use, or select troubleshooting if you're having issues.

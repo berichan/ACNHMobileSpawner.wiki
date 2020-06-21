@@ -1,0 +1,35 @@
+### Does this work on SXOS?
+
+I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:
+
+1. Install SXOS_beta_v3.0.2 by copying the boot.dat to your sdcard.
+
+2. Download sysbotbase.zip, extract to sdcard:/sxos/titles folder (not the default atmosphere path)
+
+the new folder structure should look like this:
+
+![](https://user-images.githubusercontent.com/66521620/85228068-0d432200-b3d9-11ea-9a33-6158ac114e1a.png)
+
+3. turn on your switch, connect to wifi and determine the ip address from the network settings (in previous versions of sxos I would get error codes on boot.)
+
+4. Install ACNHMobileSpawner apk on a device on the same network as the switch.
+
+5. alternatively modify this simple script to confirm you can control the switch: https://github.com/olliz0r/sys-botbase/blob/master/example_PokemonSwSh_SurpriseTrade.py
+
+### I can't connect to my console, despite having sys-botbase installed.
+
+Firstly, try restarting your console, this fixes 90% of issues.
+
+If that doesn't work, make sure you have an empty file called boot2.flag under your flags folder found at 430000000000000B/flags/
+
+If that still doesn't work, check your firewall, connection settings, vpn settings (should be off) and make sure your ip is correctly entered into the app.
+
+### I get "FailValidate" when trying to read/write RAM
+
+If you have plugins loaded/are using sys-botbase 1.5 then holding L while starting up the game will usually put you at the right inventory offset.
+
+If that fails, you can turn off validation in the latest build (0.3-a onwards) and try reading RAM again and see if you get the correct inventory values.
+
+### I tried adding X amount of an item, but it only showed up as 1 in game.
+
+The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example.

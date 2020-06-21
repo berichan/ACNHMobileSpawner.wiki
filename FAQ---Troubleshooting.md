@@ -24,7 +24,7 @@ If that doesn't work, make sure you have an empty file called boot2.flag under y
 
 If that still doesn't work, check your firewall, connection settings, vpn settings (should be off) and make sure your ip is correctly entered into the app.
 
-### I get "FailValidate" when trying to read/write RAM
+### Nothing happens or I get "FailValidate" when trying to read/write RAM
 
 If you have plugins loaded/are using sys-botbase 1.5 then holding L while starting up the game will usually put you at the right inventory offset.
 

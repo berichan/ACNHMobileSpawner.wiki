@@ -3,3 +3,5 @@
 1. Injection Types
    * [sys-botbase (Network)](https://github.com/berichan/ACNHMobileSpawner/wiki/Sys-botbase-(Network))
    * [usb-botbase (USB)](https://github.com/berichan/ACNHMobileSpawner/wiki/USB-botbase)
+2. Troubleshooting
+   * [FAQ / Troubleshooting](https://github.com/berichan/ACNHMobileSpawner/wiki/FAQ---Troubleshooting)

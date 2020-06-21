@@ -1,0 +1,5 @@
+[Home](https://github.com/berichan/ACNHMobileSpawner/wiki)
+
+1. Injection Types
+   * [sys-botbase (Network)](https://github.com/berichan/ACNHMobileSpawner/wiki/Sys-botbase-(Network))
+   * [usb-botbase (USB)](https://github.com/berichan/ACNHMobileSpawner/wiki/USB-botbase)

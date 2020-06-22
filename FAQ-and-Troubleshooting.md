@@ -30,6 +30,10 @@ If you have plugins loaded/are using sys-botbase 1.5 then holding L while starti
 
 If that fails, you can turn off validation in the latest build (0.3-a onwards) and try reading RAM again and see if you get the correct inventory values.
 
+### When I write my changes, my inventory becomes full of empty delivery boxes, empty gifts or similar.
+
+This is a common error that happens across all item spawners at this time. Try restarting your switch, then immediately loading the game while pressing L so that no other plugins are loaded.
+
 ### I tried adding X amount of an item, but it only showed up as 1 in game.
 
 The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example.

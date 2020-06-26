@@ -36,4 +36,4 @@ This is a common error that happens across all item spawners at this time. Try r
 
 ### I tried adding X amount of an item, but it only showed up as 1 in game.
 
-The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example.
+The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example. If you give yourself an item count past the top limit, it will turn into 0 (1 item) in game.

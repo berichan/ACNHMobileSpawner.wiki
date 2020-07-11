@@ -6,7 +6,7 @@ Firstly, you should remove everything from your inventory, and put something you
 
 ![](https://i.imgur.com/CCtd1Pa.png)
 
-Go into the app, connect like normal, but instead of pressing Read RAM, we'll go to the additional panel by pressing "+" in the botton right corner, and selecting thr "Hex Edit" tab.
+Go into the app, connect like normal, but instead of pressing Read RAM, we'll go to the additional panel by pressing "+" in the botton right corner, and selecting the "Hex Edit" tab.
 
 ![](https://i.imgur.com/6wOQKC0.png)
 

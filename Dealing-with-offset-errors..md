@@ -1,6 +1,6 @@
 If you get "FailValidate" or "Index was outside of the bounds of the array" as an error often, and are unable to locate which plugin/cheat/sysmodule is causing the problem, you can check how large your byte offset error is by using the built-in hex editor, starting with version 0.63-a in the additional panel (the + button in the bottom right corner). While this isn't the usual use for a hex editor, we can use it to check for this type of error. The hex editor works via both sys-bot and USB.
 
-This should be used as a last resort. Turning off all plugins/cheats/optional sysmodules should be tried as a resolution first.
+This should be used as a last resort. Turning off all plugins/cheats/optional sysmodules should be tried as a solution first.
 
 ## Process
 

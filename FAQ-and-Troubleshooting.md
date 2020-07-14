@@ -26,13 +26,15 @@ If that still doesn't work, check your firewall, connection settings, vpn settin
 
 ### Nothing happens or I get "FailValidate" when trying to read/write RAM
 
-If you have plugins loaded/are using sys-botbase 1.5 then holding L while starting up the game will usually put you at the right inventory offset.
+If you have plugins loaded, are using cheats, or (in some cases) are using sys-botbase 1.5/1.4 then holding L while starting up the game will usually put you at the right inventory offset.
 
 If that fails, you can turn off validation in the latest build (0.3-a onwards) and try reading RAM again and see if you get the correct inventory values.
 
+If you have an offset error, consider checking out the [offset error troubleshooting page](https://github.com/berichan/ACNHMobileSpawner/wiki/Dealing-with-offset-errors.), but you should turn off cheats and RAM-manipulating plugins first.
+
 ### When I write my changes, my inventory becomes full of empty delivery boxes, empty gifts or similar.
 
-This is a common error that happens across all item spawners at this time. Try restarting your switch, then immediately loading the game while pressing L so that no other plugins are loaded.
+This is a common error that happens across all item spawners at this time. Try restarting your switch, then immediately loading the game while pressing L so that no other plugins/cheats are loaded, or turn these off manually.
 
 ### I tried adding X amount of an item, but it only showed up as 1 in game.
 

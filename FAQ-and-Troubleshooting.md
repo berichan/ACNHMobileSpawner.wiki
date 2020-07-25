@@ -1,20 +1,16 @@
-### Does this work on SXOS?
+#### Here are a few tutorial videos I made for you that you might find useful, they are pretty easy to follow and go over the different editors within the app.
 
-I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:
+[Setup ACNHMS & sys-botbase](https://www.youtube.com/watch?v=c5HJgwqeb7w)
 
-1. Install SXOS_beta_v3.0.2 by copying the boot.dat to your sdcard.
+[Edit villagers](https://www.youtube.com/watch?v=5CUUZhGtsxk)
 
-2. Download sysbotbase.zip, extract to sdcard:/sxos/titles folder (not the default atmosphere path)
+[☆ Easy star tree/item tree editor ☆](https://www.youtube.com/watch?v=KEYgo9ybB8o)
 
-the new folder structure should look like this:
+[Internal/NPC item spawning](https://www.youtube.com/watch?v=q50R6ky0hIQ)
 
-![](https://user-images.githubusercontent.com/66521620/85228068-0d432200-b3d9-11ea-9a33-6158ac114e1a.png)
+[Loading item cheat codes](https://www.youtube.com/watch?v=_Fl_7OJtokk)
 
-3. turn on your switch, connect to wifi and determine the ip address from the network settings (in previous versions of sxos I would get error codes on boot.)
-
-4. Install ACNHMobileSpawner apk on a device on the same network as the switch.
-
-5. alternatively modify this simple script to confirm you can control the switch: https://github.com/olliz0r/sys-botbase/blob/master/example_PokemonSwSh_SurpriseTrade.py
+#### Below is a list of frequently asked questions. 
 
 ### I can't connect to my console, despite having sys-botbase installed.
 
@@ -39,3 +35,21 @@ This is a common error that happens across all item spawners at this time. Try r
 ### I tried adding X amount of an item, but it only showed up as 1 in game.
 
 The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example. If you give yourself an item count past the top limit, it will turn into 0 (1 item) in game.
+
+### Does this work on SXOS?
+
+I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:
+
+1. Install SXOS_beta_v3.0.2 by copying the boot.dat to your sdcard.
+
+2. Download sysbotbase.zip, extract to sdcard:/sxos/titles folder (not the default atmosphere path)
+
+the new folder structure should look like this:
+
+![](https://user-images.githubusercontent.com/66521620/85228068-0d432200-b3d9-11ea-9a33-6158ac114e1a.png)
+
+3. turn on your switch, connect to wifi and determine the ip address from the network settings (in previous versions of sxos I would get error codes on boot.)
+
+4. Install ACNHMobileSpawner apk on a device on the same network as the switch.
+
+5. alternatively modify this simple script to confirm you can control the switch: https://github.com/olliz0r/sys-botbase/blob/master/example_PokemonSwSh_SurpriseTrade.py

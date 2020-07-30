@@ -1,5 +1,4 @@
-### Below is a full list of internal items (unobtainable by the player and usually glitched) along with their item ids in hex. Do not trade these items.
-
+### Below is a full list of internal items (unobtainable by the player and usually glitched) along with their item ids in hex. Do not trade these items. All item names are translated from Japanese to English by berichan.
 
 > default tops (internal), 8FE  
 > default bottoms (internal), 8FF  
@@ -175,4 +174,8 @@
 > redd's wall display (internal), 315A  
 > reese's (lisa) flower bouquet (internal), 31BC  
 > museum's stamp stand (internal), 31C4  
+> Redd's market top (internal), 32AB  
+> Redd's market bottom (internal), 32AC  
 > pascal's scallop (internal), 32B1  
+> my design train track object (internal), 3303  
+> dream-viewing aroma pot (internal), 33A2  

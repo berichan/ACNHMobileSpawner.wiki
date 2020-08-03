@@ -1,5 +1,7 @@
 ### Below is a full list of internal items (unobtainable by the player and usually glitched) along with their item ids in hex. Do not trade these items. All item names are translated from Japanese to English by berichan.
 
+Some of these items cannot be removed easily once placed, you can call for cleanup using your nookphone to remove them now, or use map tools within the additional panel "+" in the app to clean up all internal items.
+
 > default tops (internal), 8FE  
 > default bottoms (internal), 8FF  
 > my design texture (internal), A03  

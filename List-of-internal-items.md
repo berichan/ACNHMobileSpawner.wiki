@@ -2,7 +2,7 @@
 
 Some of these items cannot be removed easily once placed, you can call for cleanup using your nookphone to remove them now, or use map tools within the additional panel "+" in the app to clean up all internal items.
 
-I am limited by github markdown, but if you want a sorted and easier to read list, [please click here (:](https://pastebin.com/AzkWV0MZ)
+I am limited by github markdown, but if you want a sorted and easier to read list, [please click here (:](https://pastebin.com/AWWigLtj)
 
 > default tops (internal), 8FE  
 > default bottoms (internal), 8FF  

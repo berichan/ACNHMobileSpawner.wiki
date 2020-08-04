@@ -2,7 +2,192 @@
 
 Some of these items cannot be removed easily once placed, you can call for cleanup using your nookphone to remove them now, or use map tools within the additional panel "+" in the app to clean up all internal items.
 
-I am limited by github markdown, but if you want a sorted and easier to read list, [please click here (:](https://pastebin.com/AWWigLtj)
+This data lives as a pastebin if required, [please click here (:](https://pastebin.com/AWWigLtj)
+
+Sorted-by-type table:
+| Translated name | Internal Type | Item ID (Hex) | Item ID (Decimal) |
+|--|--|--|--|
+| default bottoms (internal)                                   | Bottoms_Long              | 08FF | 02303   |
+| k.k. slider's concert chair (internal)                       | Ftr_1x1_Chair             | 1A9D | 06813   |
+| k.k. slider's stool (internal)                               | Ftr_1x1_Chair             | 16FC | 05884   |
+| harvey's laundry basket (internal)                           | Ftr_1x1_Floor             | 2FB1 | 12209   |
+| plaza bench (internal)                                       | Ftr_2x1_Floor             | 2FA9 | 12201   |
+| tanuki exploration helmet (permit) (internal)                | Kind_Cap                  | 2244 | 08772   |
+| airport clear chair (internal)                               | Kind_DummyFtr             | 1C37 | 07223   |
+| aquarium's long transparent corner chair (internal)          | Kind_DummyFtr             | 1AA7 | 06823   |
+| aquarium's transparent corner chair (internal)               | Kind_DummyFtr             | 1A9E | 06814   |
+| butterfly garden's transparent chair (internal)              | Kind_DummyFtr             | 1C7D | 07293   |
+| dream-viewing aroma pot (internal)                           | Kind_DummyFtr             | 33A2 | 13218   |
+| interior mode transparent NPC (internal)                     | Kind_DummyFtr             | 2B56 | 11094   |
+| large greenhouse transparent chair (internal)                | Kind_DummyFtr             | 2F50 | 12112   |
+| museum tent's transparent chair (internal)                   | Kind_DummyFtr             | 1AA8 | 06824   |
+| museum's stamp stand (internal)                              | Kind_DummyFtr             | 31C4 | 12740   |
+| museum's transparent sofa (internal)                         | Kind_DummyFtr             | 1A9F | 06815   |
+| NPC-use sold-out sign (internal)                             | Kind_DummyFtr             | 1CF2 | 07410   |
+| redd's display table M (internal)                            | Kind_DummyFtr             | 3158 | 12632   |
+| redd's display table S (internal)                            | Kind_DummyFtr             | 3157 | 12631   |
+| redd's wall display (internal)                               | Kind_DummyFtr             | 315A | 12634   |
+| resident service's transparent chair (internal)              | Kind_DummyFtr             | 2276 | 08822   |
+| resident's services clear demo table (internal)              | Kind_DummyFtr             | 2353 | 09043   |
+| resident's services office chair (internal)                  | Kind_DummyFtr             | 25B5 | 09653   |
+| shop stand M (internal)                                      | Kind_DummyFtr             | 0A3F | 02623   |
+| shop stand S (internal)                                      | Kind_DummyFtr             | 0A3E | 02622   |
+| shop's display stand M (internal)                            | Kind_DummyFtr             | 219E | 08606   |
+| shop's display stand S (internal)                            | Kind_DummyFtr             | 219D | 08605   |
+| shop's wall-mounted display sign (internal)                  | Kind_DummyFtr             | 1618 | 05656   |
+| tom nook's transparent cushion (internal)                    | Kind_DummyFtr             | 1AF1 | 06897   |
+| transparent shop chair (internal)                            | Kind_DummyFtr             | 12BA | 04794   |
+| dummy diy recipe (internal)                                  | Kind_DummyRecipe          | 0A87 | 02695   |
+| event balloon 0 (internal)                                   | Kind_EventObjFtr          | 164D | 05709   |
+| event balloon 1 (internal)                                   | Kind_EventObjFtr          | 165D | 05725   |
+| event balloon 2 (internal)                                   | Kind_EventObjFtr          | 165E | 05726   |
+| zipper's (pyontarou) combined egg balloons (internal)        | Kind_EventObjFtr          | 30F4 | 12532   |
+| harvey's island fence (internal)                             | Kind_Fence                | 2FFD | 12285   |
+| harvey's clothesline (internal)                              | Kind_Ftr                  | 2FB2 | 12210   |
+| harvey's stone kiln (internal)                               | Kind_Ftr                  | 2FC5 | 12229   |
+| present boxes (internal)                                     | Kind_Giftbox              | 0D55 | 03413   |
+| miss / failed 01 (internal)                                  | Kind_MusicMiss            | 10DB | 04315   |
+| miss / failed 02 (internal)                                  | Kind_MusicMiss            | 10DC | 04316   |
+| miss / failed 03 (internal)                                  | Kind_MusicMiss            | 10DD | 04317   |
+| my design campus (internal)                                  | Kind_MyDesignObject       | 1085 | 04229   |
+| my design easel (internal)                                   | Kind_MyDesignObject       | 1084 | 04228   |
+| my design face paint (internal)                              | Kind_MyDesignObject       | 2573 | 09587   |
+| my design floor (internal)                                   | Kind_MyDesignObject       | 2AA7 | 10919   |
+| my design train track object (internal)                      | Kind_MyDesignObject       | 3303 | 13059   |
+| my design wall (internal)                                    | Kind_MyDesignObject       | 2AA6 | 10918   |
+| my design "PRO3DS" long sleeve one piece (internal)          | Kind_MyDesignTexture      | 159A | 05530   |
+| my design clothes (internal)                                 | Kind_MyDesignTexture      | 1C2A | 07210   |
+| my design PRO A-design one piece (internal)                  | Kind_MyDesignTexture      | 10BF | 04287   |
+| my design PRO balloon one piece dress (internal)             | Kind_MyDesignTexture      | 20B1 | 08369   |
+| my design PRO boater hat (internal)                          | Kind_MyDesignTexture      | 16CD | 05837   |
+| my design PRO circle  (internal)                             | Kind_MyDesignTexture      | 20B2 | 08370   |
+| my design PRO coat (internal)                                | Kind_MyDesignTexture      | 203E | 08254   |
+| my design PRO dress (internal)                               | Kind_MyDesignTexture      | 20B0 | 08368   |
+| my design PRO kimono (internal)                              | Kind_MyDesignTexture      | 20B4 | 08372   |
+| my design PRO knit cap (internal)                            | Kind_MyDesignTexture      | 16CC | 05836   |
+| my design PRO mesh cap (internal)                            | Kind_MyDesignTexture      | 16BE | 05822   |
+| my design PRO non-sleeve shirt (internal)                    | Kind_MyDesignTexture      | 203B | 08251   |
+| my design PRO one piece dress (internal)                     | Kind_MyDesignTexture      | 20AF | 08367   |
+| my design PRO parka (internal)                               | Kind_MyDesignTexture      | 203D | 08253   |
+| my design PRO shirt (internal)                               | Kind_MyDesignTexture      | 2024 | 08228   |
+| my design PRO sweater (internal)                             | Kind_MyDesignTexture      | 203C | 08252   |
+| my design PRO Y-shirt (internal)                             | Kind_MyDesignTexture      | 10C0 | 04288   |
+| my design PRO3DS horned hat (internal)                       | Kind_MyDesignTexture      | 2555 | 09557   |
+| my design PRO3DS knit cap (internal)                         | Kind_MyDesignTexture      | 2556 | 09558   |
+| my design PRO3DS long sleeve one piece dress (internal)      | Kind_MyDesignTexture      | 2552 | 09554   |
+| my design PRO3DS short sleeve one piece dress (internal)     | Kind_MyDesignTexture      | 2550 | 09552   |
+| my design PRO3DS short sleeve top (internal)                 | Kind_MyDesignTexture      | 2553 | 09555   |
+| my design PRO3DS sleeveless one piece dress (internal)       | Kind_MyDesignTexture      | 2551 | 09553   |
+| my design PRO3DS sleeveless top (internal)                   | Kind_MyDesignTexture      | 2554 | 09556   |
+| my design texture (internal)                                 | Kind_MyDesignTexture      | 0A03 | 02563   |
+| NPC room marker (clothes bed) (internal)                     | Kind_NnpcRoomMarker       | 1691 | 05777   |
+| NPC room marker (clothes wall) (internal)                    | Kind_NnpcRoomMarker       | 1692 | 05778   |
+| NPC room marker (fish) (internal)                            | Kind_NnpcRoomMarker       | 1694 | 05780   |
+| NPC room marker (floor 1x1) (internal)                       | Kind_NnpcRoomMarker       | 169E | 05790   |
+| NPC room marker (floor 2x1) (internal)                       | Kind_NnpcRoomMarker       | 169F | 05791   |
+| NPC room marker (floor 2x2) (internal)                       | Kind_NnpcRoomMarker       | 16A0 | 05792   |
+| NPC room marker (insect) (internal)                          | Kind_NnpcRoomMarker       | 1693 | 05779   |
+| NPC room marker (music) (internal)                           | Kind_NnpcRoomMarker       | 1690 | 05776   |
+| bbq skewer (internal)                                        | Kind_NpcOutfit            | 217C | 08572   |
+| blather's smartphone (internal)                              | Kind_NpcOutfit            | 1C79 | 07289   |
+| book (fish) (internal)                                       | Kind_NpcOutfit            | 2354 | 09044   |
+| book (flowers) (internal)                                    | Kind_NpcOutfit            | 2355 | 09045   |
+| book (fossils) (internal)                                    | Kind_NpcOutfit            | 2625 | 09765   |
+| book (insect) (internal)                                     | Kind_NpcOutfit            | 0C8D | 03213   |
+| book (manga) (internal)                                      | Kind_NpcOutfit            | 1BD3 | 07123   |
+| broom (internal)                                             | Kind_NpcOutfit            | 1120 | 04384   |
+| c.j.'s fishing rod (internal)                                | Kind_NpcOutfit            | 1F20 | 07968   |
+| c.j.'s smartphone (internal)                                 | Kind_NpcOutfit            | 2557 | 09559   |
+| coffee (internal)                                            | Kind_NpcOutfit            | 1124 | 04388   |
+| cyrus's (kaizo) clothes (internal)                           | Kind_NpcOutfit            | 305C | 12380   |
+| cyrus's (kaizo) tuxedo (internal)                            | Kind_NpcOutfit            | 3105 | 12549   |
+| dodo's cup (internal)                                        | Kind_NpcOutfit            | 2624 | 09764   |
+| dodo's headset (internal)                                    | Kind_NpcOutfit            | 1C58 | 07256   |
+| dodo's sunglasses (internal)                                 | Kind_NpcOutfit            | 1C78 | 07288   |
+| dumbbell (heavy) (internal)                                  | Kind_NpcOutfit            | 1CE3 | 07395   |
+| dumbbell (internal)                                          | Kind_NpcOutfit            | 1568 | 05480   |
+| feather duster (internal)                                    | Kind_NpcOutfit            | 1C8D | 07309   |
+| firewood (internal)                                          | Kind_NpcOutfit            | 1756 | 05974   |
+| flick's spikey goth net (internal)                           | Kind_NpcOutfit            | 2594 | 09620   |
+| fruit basket (NPC held) (internal)                           | Kind_NpcOutfit            | 1BD6 | 07126   |
+| gullivar's smartphone (internal)                             | Kind_NpcOutfit            | 1C7A | 07290   |
+| hammer (internal)                                            | Kind_NpcOutfit            | 2B79 | 11129   |
+| ice cream (chocolate) (internal)                             | Kind_NpcOutfit            | 22E0 | 08928   |
+| ice cream (orange) (internal)                                | Kind_NpcOutfit            | 22DF | 08927   |
+| ice cream (soda) (internal)                                  | Kind_NpcOutfit            | 1126 | 04390   |
+| isabelle's new year's eve skirt (internal)                   | Kind_NpcOutfit            | 15BB | 05563   |
+| isabelle's new year's eve top (internal)                     | Kind_NpcOutfit            | 15BA | 05562   |
+| isabelle's shoes (black) (internal)                          | Kind_NpcOutfit            | 107D | 04221   |
+| isabelle's shoes (brown) (internal)                          | Kind_NpcOutfit            | 1EE3 | 07907   |
+| isabelle's smartphone (internal)                             | Kind_NpcOutfit            | 1C98 | 07320   |
+| isabelle's summer skirt (internal)                           | Kind_NpcOutfit            | 107A | 04218   |
+| isabelle's summer top (internal)                             | Kind_NpcOutfit            | 1EF5 | 07925   |
+| isabelle's water spray bottle (internal)                     | Kind_NpcOutfit            | 2275 | 08821   |
+| isabelle's winter skirt (internal)                           | Kind_NpcOutfit            | 117C | 04476   |
+| isabelle's winter top (internal)                             | Kind_NpcOutfit            | 1F5D | 08029   |
+| k.k. slider's guitar (internal)                              | Kind_NpcOutfit            | 1068 | 04200   |
+| labelle's sketch book (internal)                             | Kind_NpcOutfit            | 1C75 | 07285   |
+| minestrone (internal)                                        | Kind_NpcOutfit            | 217D | 08573   |
+| NPC candy (internal)                                         | Kind_NpcOutfit            | 1E4C | 07756   |
+| NPC cup (internal)                                           | Kind_NpcOutfit            | 1DF5 | 07669   |
+| NPC held bag (cool) (internal)                               | Kind_NpcOutfit            | 1C90 | 07312   |
+| NPC held bag (cute) (internal)                               | Kind_NpcOutfit            | 1C8F | 07311   |
+| NPC held book (exercise magazine) (internal)                 | Kind_NpcOutfit            | 1C94 | 07316   |
+| NPC held book (fashion) (internal)                           | Kind_NpcOutfit            | 1C92 | 07314   |
+| NPC held book (music magazine) (internal)                    | Kind_NpcOutfit            | 1C93 | 07315   |
+| NPC held book (novel) (internal)                             | Kind_NpcOutfit            | 1C91 | 07313   |
+| NPC held doughnut (donut) (internal)                         | Kind_NpcOutfit            | 1CE5 | 07397   |
+| NPC held green tea (internal)                                | Kind_NpcOutfit            | 1CE8 | 07400   |
+| NPC held insect magnifying glass (internal)                  | Kind_NpcOutfit            | 1CE9 | 07401   |
+| NPC held juice (internal)                                    | Kind_NpcOutfit            | 1CE7 | 07399   |
+| NPC held sandwich (internal)                                 | Kind_NpcOutfit            | 1CE6 | 07398   |
+| NPC smoothie (beige) (internal)                              | Kind_NpcOutfit            | 1F62 | 08034   |
+| NPC smoothie (internal)                                      | Kind_NpcOutfit            | 1DF7 | 07671   |
+| NPC smoothie (pink) (internal)                               | Kind_NpcOutfit            | 1F61 | 08033   |
+| NPC teacup (internal)                                        | Kind_NpcOutfit            | 1DF6 | 07670   |
+| NPC-use weed (branch) (internal)                             | Kind_NpcOutfit            | 1EB7 | 07863   |
+| NPC-use weed (foxtail)  (internal)                           | Kind_NpcOutfit            | 1EB6 | 07862   |
+| NPC-use weed (silvergrass, susuki) (internal)                | Kind_NpcOutfit            | 1EB8 | 07864   |
+| pascal's scallop (internal)                                  | Kind_NpcOutfit            | 32B1 | 12977   |
+| redd's apron (internal)                                      | Kind_NpcOutfit            | 3031 | 12337   |
+| Redd's market bottom (internal)                              | Kind_NpcOutfit            | 32AC | 12972   |
+| Redd's market top (internal)                                 | Kind_NpcOutfit            | 32AB | 12971   |
+| reese's (lisa) bell (internal)                               | Kind_NpcOutfit            | 3104 | 12548   |
+| reese's (lisa) clothes (internal)                            | Kind_NpcOutfit            | 305D | 12381   |
+| reese's (lisa) dress (internal)                              | Kind_NpcOutfit            | 3103 | 12547   |
+| reese's (lisa) flower bouquet (internal)                     | Kind_NpcOutfit            | 31BC | 12732   |
+| rover's clothes (internal)                                   | Kind_NpcOutfit            | 2A71 | 10865   |
+| shopping bag (high) (internal)                               | Kind_NpcOutfit            | 1BD5 | 07125   |
+| shopping bag (internal)                                      | Kind_NpcOutfit            | 111F | 04383   |
+| shopping bag (low) (internal)                                | Kind_NpcOutfit            | 1BD4 | 07124   |
+| timmy nook's apron (internal)                                | Kind_NpcOutfit            | 1404 | 05124   |
+| timmy nook's apron top (internal)                            | Kind_NpcOutfit            | 1C84 | 07300   |
+| timmy nook's smartphone (internal)                           | Kind_NpcOutfit            | 1C97 | 07319   |
+| timmy nook's top (internal)                                  | Kind_NpcOutfit            | 1C85 | 07301   |
+| timmy nook's tour flag (internal)                            | Kind_NpcOutfit            | 1AE6 | 06886   |
+| tom nook's new years eve bottom (internal)                   | Kind_NpcOutfit            | 1683 | 05763   |
+| tom nook's new years eve top (internal)                      | Kind_NpcOutfit            | 1682 | 05762   |
+| tom nook's smartphone (internal)                             | Kind_NpcOutfit            | 1AB4 | 06836   |
+| tom nook's summer bottoms (internal)                         | Kind_NpcOutfit            | 0DF3 | 03571   |
+| tom nook's summer top (internal)                             | Kind_NpcOutfit            | 0DEC | 03564   |
+| tom nook's summer top (internal)                             | Kind_NpcOutfit            | 1737 | 05943   |
+| tom nook's winter bottoms (internal)                         | Kind_NpcOutfit            | 10A4 | 04260   |
+| tom nook's winter top (internal)                             | Kind_NpcOutfit            | 10B6 | 04278   |
+| tom nook's winter top (internal)                             | Kind_NpcOutfit            | 1739 | 05945   |
+| pinata hitting stick (internal)                              | Kind_PinataStick          | 0B0D | 02829   |
+| painting brush (internal)                                    | Kind_PlayerDemoOutfit     | 3148 | 12616   |
+| spanner and hammer (internal)                                | Kind_PlayerDemoOutfit     | 17D4 | 06100   |
+| demo use tanuki mile card (internal)                         | Kind_SequenceOnly         | 2FB4 | 12212   |
+| dummy ー× (internal)                                          | Kind_SequenceOnly         | 1AF0 | 06896   |
+| dummy ー〇 (internal)                                          | Kind_SequenceOnly         | 1AEF | 06895   |
+| generic fabric (internal)                                    | Kind_SequenceOnly         | 2443 | 09283   |
+| map (internal)                                               | Kind_SequenceOnly         | 17AA | 06058   |
+| memo (internal)                                              | Kind_SequenceOnly         | 0C05 | 03077   |
+| my phone (internal)                                          | Kind_SequenceOnly         | 0C04 | 03076   |
+| player's smartphone (internal)                               | Kind_SmartPhone           | 1515 | 05397   |
+| default tops (internal)                                      | Top_Short                 | 08FE | 02302   |
+
+Raw list ordered by item ID:
 
 > default tops (internal), 8FE  
 > default bottoms (internal), 8FF  

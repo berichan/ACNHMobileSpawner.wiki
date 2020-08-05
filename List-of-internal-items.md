@@ -161,17 +161,17 @@ Sorted-by-type table:
 | timmy nook's apron (internal)                                | まめきち前掛け                        | Kind_NpcOutfit            | 1404 | 05124   |
 | timmy nook's apron top (internal)                            | まめきちエプロントップス                   | Kind_NpcOutfit            | 1C84 | 07300   |
 | timmy nook's smartphone (internal)                           | スマホ（まめきち）                      | Kind_NpcOutfit            | 1C97 | 07319   |
+| timmy nook's summer top (internal)                           | まめきち夏服トップス                     | Kind_NpcOutfit            | 1737 | 05943   |
 | timmy nook's top (internal)                                  | まめきちのキャップ                      | Kind_NpcOutfit            | 1C85 | 07301   |
 | timmy nook's tour flag (internal)                            | まめきちツアー旗                       | Kind_NpcOutfit            | 1AE6 | 06886   |
+| timmy nook's winter top (internal)                           | まめきち冬服トップス                     | Kind_NpcOutfit            | 1739 | 05945   |
 | tom nook's new years eve bottom (internal)                   | たぬきちカウントダウンボトムス                | Kind_NpcOutfit            | 1683 | 05763   |
 | tom nook's new years eve top (internal)                      | たぬきちカウントダウントップス                | Kind_NpcOutfit            | 1682 | 05762   |
 | tom nook's smartphone (internal)                             | スマホ（たぬきち）                      | Kind_NpcOutfit            | 1AB4 | 06836   |
 | tom nook's summer bottoms (internal)                         | たぬきち夏服ボトムス                     | Kind_NpcOutfit            | 0DF3 | 03571   |
 | tom nook's summer top (internal)                             | たぬきち夏服トップス                     | Kind_NpcOutfit            | 0DEC | 03564   |
-| tom nook's summer top (internal)                             | まめきち夏服トップス                     | Kind_NpcOutfit            | 1737 | 05943   |
 | tom nook's winter bottoms (internal)                         | たぬきち冬服ボトムス                     | Kind_NpcOutfit            | 10A4 | 04260   |
 | tom nook's winter top (internal)                             | たぬきち冬服トップス                     | Kind_NpcOutfit            | 10B6 | 04278   |
-| tom nook's winter top (internal)                             | まめきち冬服トップス                     | Kind_NpcOutfit            | 1739 | 05945   |
 | pinata hitting stick (internal)                              | ピニャータわりぼう                      | Kind_PinataStick          | 0B0D | 02829   |
 | painting brush (internal)                                    | はけ                             | Kind_PlayerDemoOutfit     | 3148 | 12616   |
 | spanner and hammer (internal)                                | スパナとかなづち                       | Kind_PlayerDemoOutfit     | 17D4 | 06100   |

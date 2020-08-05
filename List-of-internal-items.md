@@ -1,8 +1,6 @@
-### Below is a full list of internal items (unobtainable by the player and usually glitched) along with their item ids in hex. Do not trade these items. All item names are translated from Japanese to English by berichan.
+### Below is a full list of internal items (unobtainable by the player and usually glitched) exposed by the app along with their item ids in hex. Do not trade these items. All item names are translated from Japanese to English by berichan.
 
 Some of these items cannot be removed easily once placed, you can call for cleanup using your nookphone to remove them now, or use map tools within the additional panel "+" in the app to clean up all internal items.
-
-This data lives as a pastebin if required, [please click here (:](https://pastebin.com/AWWigLtj)
 
 Sorted-by-type table:
 | Translated name | 日本語 | Internal Type | Item ID (Hex) | Item ID (Decimal) |

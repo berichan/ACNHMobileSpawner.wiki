@@ -40,7 +40,7 @@ The game counts 0 as the first of an item. If the top limit of an item stack is 
 
 I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:
 
-1. Install SXOS_beta_v3.0.2 by copying the boot.dat to your sdcard.
+1. Install SXOS_beta_v3.0.2 (or a later version) by copying the boot.dat to your sdcard.
 
 2. Download sysbotbase.zip, extract to sdcard:/sxos/titles folder (not the default atmosphere path)
 

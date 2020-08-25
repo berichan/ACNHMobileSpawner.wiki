@@ -4,8 +4,6 @@
 
 [Edit villagers](https://www.youtube.com/watch?v=5CUUZhGtsxk)
 
-[☆ Easy star tree/item tree editor ☆](https://www.youtube.com/watch?v=KEYgo9ybB8o)
-
 [Internal/NPC item spawning](https://www.youtube.com/watch?v=q50R6ky0hIQ)
 
 [Loading item cheat codes](https://www.youtube.com/watch?v=_Fl_7OJtokk)
@@ -28,7 +26,7 @@ If that fails, you can turn off validation in the latest build (0.3-a onwards) a
 
 If you have an offset error, consider checking out the [offset error troubleshooting page](https://github.com/berichan/ACNHMobileSpawner/wiki/Dealing-with-offset-errors.), but you should turn off cheats and RAM-manipulating plugins first.
 
-### When I write my changes, my inventory becomes full of empty delivery boxes, empty gifts or similar.
+### When I write my changes, my inventory becomes full of empty delivery boxes, empty gifts or similar OR when I edit the map, all my tiles have empty dig stars on them.
 
 This is a common error that happens across all item spawners at this time. Try restarting your switch, then immediately loading the game while pressing L so that no other plugins/cheats are loaded, or turn these off manually.
 

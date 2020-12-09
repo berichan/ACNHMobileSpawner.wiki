@@ -6,7 +6,5 @@
 2. Troubleshooting
    * [FAQ / Troubleshooting](https://github.com/berichan/ACNHMobileSpawner/wiki/FAQ-and-Troubleshooting)
    * [Offset errors](https://github.com/berichan/ACNHMobileSpawner/wiki/Dealing-with-offset-errors.)
-3. Lists
-   * [ACNH Internal item list](https://github.com/berichan/ACNHMobileSpawner/wiki/List-of-internal-items)
 
  

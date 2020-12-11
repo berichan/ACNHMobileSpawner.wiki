@@ -26,6 +26,10 @@ If that fails, you can turn off validation in the latest build (0.3-a onwards) a
 
 If you have an offset error, consider checking out the [offset error troubleshooting page](https://github.com/berichan/ACNHMobileSpawner/wiki/Dealing-with-offset-errors.), but you should turn off cheats and RAM-manipulating plugins first.
 
+### When I Read RAM, I get either 1) an empty inventory or 2) an inventory full of different items I don't recognise or 3) another player's inventory
+
+From 1.6.0 onwards, the way the game sets your inventory offset has been changed. If you are the only player on your island, this wont affect you. If you have multiple players on your island, indexes will change depending on the player you're currently playing as. The player index can be changed in the settings (gear in the top left corner) as always. I recommend you "fetch names" from the settings if you're running into trouble to see whose inventory you are changing.
+
 ### When I write my changes, my inventory becomes full of empty delivery boxes, empty gifts or similar OR when I edit the map, all my tiles have empty dig stars on them.
 
 This is a common error that happens across all item spawners at this time. Try restarting your switch, then immediately loading the game while pressing L so that no other plugins/cheats are loaded, or turn these off manually.

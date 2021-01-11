@@ -38,6 +38,10 @@ Try restarting your switch, then immediately loading the game while pressing L s
 
 The game counts 0 as the first of an item. If the top limit of an item stack is 10, you need to give yourself a count of 9, for example. If you give yourself an item count past the top limit, it will turn into 0 (1 item) in game.
 
+### Atmosphere crashes with error code 2168-0002 (0x4a8)
+
+Sys-botbase is crashing, usually because you have too many logs or a low quality sd card. Either clear all crash/fatal reports, reinstall atmosphere or try a different sd card.
+
 ### Does this work on SXOS?
 
 I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:

@@ -40,7 +40,7 @@ The game counts 0 as the first of an item. If the top limit of an item stack is 
 
 ### Atmosphere crashes with error code 2168-0002 (0x4a8)
 
-Sys-botbase is crashing, usually because you have too many logs or a low quality sd card. Either clear all crash/fatal reports, reinstall atmosphere or try a different sd card.
+Sys-botbase is crashing, usually because you have too many logs or a low quality sd card. Either delete all crash/fatal reports from the atmosphere folder, re-install atmosphere or try a different sd card.
 
 ### Does this work on SXOS?
 

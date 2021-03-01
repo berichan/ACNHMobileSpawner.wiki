@@ -22,7 +22,7 @@ If that still doesn't work, check your firewall, connection settings, vpn settin
 
 If you have plugins loaded, are using cheats, or (in some cases) are using sys-botbase 1.5/1.4 then holding L while starting up the game will usually put you at the right inventory offset.
 
-If that fails, you can turn off validation in the latest build (0.3-a onwards) and try reading RAM again and see if you get the correct inventory values.
+If that fails, you can turn off validation in the settings and try reading RAM again and see if you get the correct inventory values.
 
 If you have an offset error, consider checking out the [offset error troubleshooting page](https://github.com/berichan/ACNHMobileSpawner/wiki/Dealing-with-offset-errors.), but you should turn off cheats and RAM-manipulating plugins first.
 

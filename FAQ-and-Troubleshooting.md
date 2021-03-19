@@ -14,6 +14,8 @@
 
 You can't use this app without a switch running the custom firmware, Atmosphere. Installing custom firmware is beyond the scope of this app, follow a guide and install that first.
 
+You may use catalogue mode without a hacked switch, but only with the order bot I develop.
+
 ### I can't connect to my console, despite having sys-botbase installed.
 
 Firstly, try restarting your console, this fixes 90% of issues.

@@ -10,6 +10,10 @@
 
 #### Below is a list of frequently asked questions. 
 
+### I don't have cfw / I don't know what cfw is / my switch isn't hacked / my switch is patched
+
+You can't use this app without a switch running the custom firmware, Atmosphere. Installing custom firmware is beyond the scope of this app, follow a guide and install that first.
+
 ### I can't connect to my console, despite having sys-botbase installed.
 
 Firstly, try restarting your console, this fixes 90% of issues.

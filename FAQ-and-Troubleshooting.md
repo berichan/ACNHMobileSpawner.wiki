@@ -52,6 +52,9 @@ Sys-botbase is crashing, usually because you have too many logs or a low quality
 
 ### Does this work on SXOS?
 
+Short answer: No, switch to Atmosphere.
+
+Long answer:
 I can't verify whether or not this works on SXOS because I don't have a console running this. If you have SXOS 3.0.2 you can try the following posted by reddit user u/diabesity:
 
 1. Install SXOS_beta_v3.0.2 (or a later version) by copying the boot.dat to your sdcard.

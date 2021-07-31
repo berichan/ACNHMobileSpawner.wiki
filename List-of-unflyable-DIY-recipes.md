@@ -1,6 +1,6 @@
 The following DIY recipes cannot be taken on a flight, otherwise they will disappear from the player's inventory.
 
-This list is correct as of ACNH update 1.11.0. I will update this page whenever a new game update happens. Link to this page for the most updated list.
+This list is correct as of ACNH update 1.11.0.
 
 ```
 campfire

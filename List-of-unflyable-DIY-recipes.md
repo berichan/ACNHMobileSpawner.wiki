@@ -1,4 +1,4 @@
-The following DIY recipes cannot be taken on a flight, otherwise they will disappear from the player's inventory.
+The following DIY recipes cannot be taken on a flight or kept between play sessions, otherwise they will disappear from the player's inventory.
 
 This list is complete as of ACNH update 1.11.1. (No changes since 1.11.0)
 

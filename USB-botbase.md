@@ -1,6 +1,6 @@
 USB functionality works on Android, with experimental native support for Windows, OSX and Linux. The code is heavily based on [NHSE](https://github.com/kwsch/NHSE)'s USB injection functionality, which I also wrote, but no longer uses Libusbdotnet.
 
-USB functionality is great because you can visit an island using local network play and inject and throw a bunch of cool things like gold/nmts/fossils or anything else you'd like on the floor and leave them there. I use this to transfer items from my offline atmosphere console to my legit online console all the time, but I am not responsible if you get banned for this.
+USB functionality is great because you can visit an island using local network play and inject and throw a bunch of cool things like gold/nmts/fossils or anything else you'd like on the floor and leave them there. I use this to transfer items from my offline atmosphere console to my mariko online console all the time, but I am not responsible if you get banned for this.
 
 You will firstly need to download and install USB-botbase from https://github.com/Koi-3088/USB-Botbase/releases to your console, no driver or library is required on your Android device as this functionality is handled by the app. On Windows, you will need to follow the setup instructions on the USB-botbase page minus pyusb which is NOT required. On MacOSX you will simply need to install libusb by opening the terminal and running the command `brew install libusb`
 

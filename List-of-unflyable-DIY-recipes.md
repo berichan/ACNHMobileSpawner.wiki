@@ -1,6 +1,6 @@
 The following DIY recipes cannot be taken on a flight or kept between play sessions, otherwise they will disappear from the player's inventory.
 
-This list is complete as of ACNH update 1.11.1. (No changes since 1.11.0)
+This list is complete as of ACNH update 2.0.0
 
 ```
 campfire
@@ -43,29 +43,30 @@ bridge construction kit
 campsite construction kit
 garbage-heap flooring
 recycled-can thumb piano
+large lattice fence
 golden watering can
 golden axe
-recycled boots (Brown)
-earth-egg shell (Red)
-earth-egg outfit (Red)
-earth-egg shoes (Red)
-stone-egg shell (Yellow)
-stone-egg outfit (Yellow)
-stone-egg shoes (Yellow)
-leaf-egg shell (Green)
-leaf-egg outfit (Green)
-leaf-egg shoes (Green)
-wood-egg shell (Orange)
-wood-egg outfit (Orange)
-wood-egg shoes (Orange)
-sky-egg shell (Blue)
-sky-egg outfit (Blue)
-sky-egg shoes (Blue)
-water-egg shell (Purple)
-water-egg outfit (Purple)
-water-egg shoes (Purple)
-egg party hat (Colorful)
-egg party dress (Colorful)
+recycled boots (No Variations)
+earth-egg shell (No Variations)
+earth-egg outfit (No Variations)
+earth-egg shoes (No Variations)
+stone-egg shell (No Variations)
+stone-egg outfit (No Variations)
+stone-egg shoes (No Variations)
+leaf-egg shell (No Variations)
+leaf-egg outfit (No Variations)
+leaf-egg shoes (No Variations)
+wood-egg shell (No Variations)
+wood-egg outfit (No Variations)
+wood-egg shoes (No Variations)
+sky-egg shell (No Variations)
+sky-egg outfit (No Variations)
+sky-egg shoes (No Variations)
+water-egg shell (No Variations)
+water-egg outfit (No Variations)
+water-egg shoes (No Variations)
+egg party hat (No Variations)
+egg party dress (No Variations)
 King Tut mask (Gold)
 Turkey Day garden stand
 Turkey Day hearth
@@ -75,4 +76,62 @@ Turkey Day table
 Turkey Day casserole
 Turkey Day wheat decor
 Turkey Day table setting
+partition wall
+tall concrete island counter
+tall brick island counter
+low concrete island counter
+low brick island counter
+tall wooden island counter
+low simple island counter
+tall simple island counter
+low wooden island counter
+tall steel island counter
+low steel island counter
+tall golden island counter
+tall marble island counter
+low golden island counter
+low marble island counter
+brick pillar
+marble pillar
+simple pillar
+steel pillar
+golden pillar
+wooden pillar
+concrete pillar
+carrot potage
+gnocchi di patate
+seaweed soup
+carrot cake
+poke
+salmon sandwich
+flour
+whole-wheat flour
+sugar
+brown sugar
+sea-bass pie
+brown-sugar cupcakes
+salmon bagel sandwich
+squid-ink curry
+tomato curry
+pumpkin bagel sandwich
+pancakes
+pesce all'acqua pazza
+karei no nitsuke
+aji fry
+sautéed olive flounder
+grilled sea bass with herbs
+carpaccio di salmone
+carpaccio di marlin blu
+barred-knifejaw carpaccio
+tomato puree
+anchoas al ajillo
+sardines in oil
+gratin
+clam chowder
+pumpkin pie
+olive-flounder meunière
+organic bread
+park fence
+squid-ink spaghetti
+stonework kitchen
 ```

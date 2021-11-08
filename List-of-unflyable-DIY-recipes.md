@@ -2,6 +2,8 @@ The following DIY recipes cannot be taken on a flight or kept between play sessi
 
 This list is complete as of ACNH update 2.0.0
 
+If someone has linked to this page to sell these to you, please note that the full set of DIYs is available for free as a delivery on our [discord server.](https://discord.gg/berichan)
+
 ```
 campfire
 flimsy fishing rod

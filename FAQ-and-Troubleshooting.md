@@ -26,9 +26,9 @@ If that still doesn't work, check your firewall, connection settings, vpn settin
 
 ### Nothing happens or I get "FailValidate" when trying to read/write RAM
 
-Firstly, make sure you are using the latest version of the app and are on the latest update version of ACNH. Most people having this issue have forgotten to update their game to the latest version or are using an older version of the app.
+Firstly, make sure you are using the latest version of the app and are on the latest update version of ACNH. Most people having this issue have forgotten to update their game to the latest version or are using an older version of the app. Ensure you have the latest version of sys-botbase installed too.
 
-If you have plugins loaded, are using cheats, or (in some cases) are using sys-botbase 1.5/1.4 then holding L while starting up the game will usually put you at the right inventory offset.
+If you have plugins loaded, are using cheats then holding L while starting up the game will usually put you at the right inventory offset.
 
 If that fails, you can turn off validation in the settings and try reading RAM again and see if you get the correct inventory values.
 

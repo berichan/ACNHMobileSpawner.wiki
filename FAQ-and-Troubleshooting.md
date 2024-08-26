@@ -18,7 +18,7 @@ You may use catalogue mode without a hacked switch, but only with the order bot 
 
 ### I can't connect to my console, despite having sys-botbase installed.
 
-Firstly, try restarting your console, this fixes 90% of issues.
+Firstly, try restarting your console, this fixes 90% of issues. Your joy-con HOME button must [glow on startup](https://github.com/olliz0r/sys-botbase?tab=readme-ov-file#installation) for sys-botbase to have been installed correctly.
 
 If that doesn't work, make sure you have an empty file called boot2.flag under your flags folder found at 430000000000000B/flags/
 
